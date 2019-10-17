@@ -1,1 +1,1 @@
-Welcome to the k2 wiki!
+Welcome to the K2 wiki!
